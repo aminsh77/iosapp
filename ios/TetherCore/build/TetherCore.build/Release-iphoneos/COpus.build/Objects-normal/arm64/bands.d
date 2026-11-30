@@ -1,0 +1,29 @@
+dependencies: \
+  /Users/aminsharifi/Desktop/tether/ios/TetherCore/Sources/COpus/celt/bands.c \
+  /Users/aminsharifi/Desktop/tether/ios/TetherCore/Sources/COpus/config/config.h \
+  /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/usr/include/DarwinFoundation1.modulemap \
+  /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/17/include/module.modulemap \
+  /Users/aminsharifi/Desktop/tether/ios/TetherCore/Sources/COpus/celt/bands.h \
+  /Users/aminsharifi/Desktop/tether/ios/TetherCore/Sources/COpus/celt/arch.h \
+  /Users/aminsharifi/Desktop/tether/ios/TetherCore/Sources/COpus/include/opus_types.h \
+  /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/usr/include/DarwinFoundation2.modulemap \
+  /Users/aminsharifi/Desktop/tether/ios/TetherCore/Sources/COpus/include/opus_defines.h \
+  /Users/aminsharifi/Desktop/tether/ios/TetherCore/Sources/COpus/celt/modes.h \
+  /Users/aminsharifi/Desktop/tether/ios/TetherCore/Sources/COpus/celt/celt.h \
+  /Users/aminsharifi/Desktop/tether/ios/TetherCore/Sources/COpus/include/opus_custom.h \
+  /Users/aminsharifi/Desktop/tether/ios/TetherCore/Sources/COpus/celt/entenc.h \
+  /Users/aminsharifi/Desktop/tether/ios/TetherCore/Sources/COpus/celt/entcode.h \
+  /Users/aminsharifi/Desktop/tether/ios/TetherCore/Sources/COpus/celt/ecintrin.h \
+  /Users/aminsharifi/Desktop/tether/ios/TetherCore/Sources/COpus/celt/entdec.h \
+  /Users/aminsharifi/Desktop/tether/ios/TetherCore/Sources/COpus/celt/mdct.h \
+  /Users/aminsharifi/Desktop/tether/ios/TetherCore/Sources/COpus/celt/kiss_fft.h \
+  /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS.sdk/usr/include/DarwinFoundation3.modulemap \
+  /Users/aminsharifi/Desktop/tether/ios/TetherCore/Sources/COpus/celt/cpu_support.h \
+  /Users/aminsharifi/Desktop/tether/ios/TetherCore/Sources/COpus/celt/rate.h \
+  /Users/aminsharifi/Desktop/tether/ios/TetherCore/Sources/COpus/celt/cwrs.h \
+  /Users/aminsharifi/Desktop/tether/ios/TetherCore/Sources/COpus/celt/stack_alloc.h \
+  /Users/aminsharifi/Desktop/tether/ios/TetherCore/Sources/COpus/celt/vq.h \
+  /Users/aminsharifi/Desktop/tether/ios/TetherCore/Sources/COpus/celt/os_support.h \
+  /Users/aminsharifi/Desktop/tether/ios/TetherCore/Sources/COpus/celt/mathops.h \
+  /Users/aminsharifi/Desktop/tether/ios/TetherCore/Sources/COpus/celt/quant_bands.h \
+  /Users/aminsharifi/Desktop/tether/ios/TetherCore/Sources/COpus/celt/pitch.h

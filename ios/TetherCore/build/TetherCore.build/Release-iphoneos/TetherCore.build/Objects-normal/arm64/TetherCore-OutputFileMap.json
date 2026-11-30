@@ -1,0 +1,101 @@
+{
+  "" : {
+    "const-values" : "/Users/aminsharifi/Desktop/tether/ios/TetherCore/build/TetherCore.build/Release-iphoneos/TetherCore.build/Objects-normal/arm64/TetherCore-primary.swiftconstvalues",
+    "dependencies" : "/Users/aminsharifi/Desktop/tether/ios/TetherCore/build/TetherCore.build/Release-iphoneos/TetherCore.build/Objects-normal/arm64/TetherCore-primary.d",
+    "diagnostics" : "/Users/aminsharifi/Desktop/tether/ios/TetherCore/build/TetherCore.build/Release-iphoneos/TetherCore.build/Objects-normal/arm64/TetherCore-primary.dia",
+    "emit-module-dependencies" : "/Users/aminsharifi/Desktop/tether/ios/TetherCore/build/TetherCore.build/Release-iphoneos/TetherCore.build/Objects-normal/arm64/TetherCore-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/aminsharifi/Desktop/tether/ios/TetherCore/build/TetherCore.build/Release-iphoneos/TetherCore.build/Objects-normal/arm64/TetherCore-primary-emit-module.dia",
+    "pch" : "/Users/aminsharifi/Desktop/tether/ios/TetherCore/build/TetherCore.build/Release-iphoneos/TetherCore.build/Objects-normal/arm64/TetherCore-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/aminsharifi/Desktop/tether/ios/TetherCore/build/TetherCore.build/Release-iphoneos/TetherCore.build/Objects-normal/arm64/TetherCore-primary.swiftdeps"
+  },
+  "/Users/aminsharifi/Desktop/tether/ios/TetherCore/Sources/TetherCore/AudioRoute.swift" : {
+    "index-unit-output-path" : "/TetherCore.build/Release-iphoneos/TetherCore.build/Objects-normal/arm64/AudioRoute.o",
+    "llvm-bc" : "/Users/aminsharifi/Desktop/tether/ios/TetherCore/build/TetherCore.build/Release-iphoneos/TetherCore.build/Objects-normal/arm64/AudioRoute.bc",
+    "object" : "/Users/aminsharifi/Desktop/tether/ios/TetherCore/build/TetherCore.build/Release-iphoneos/TetherCore.build/Objects-normal/arm64/AudioRoute.o"
+  },
+  "/Users/aminsharifi/Desktop/tether/ios/TetherCore/Sources/TetherCore/DialLink.swift" : {
+    "index-unit-output-path" : "/TetherCore.build/Release-iphoneos/TetherCore.build/Objects-normal/arm64/DialLink.o",
+    "llvm-bc" : "/Users/aminsharifi/Desktop/tether/ios/TetherCore/build/TetherCore.build/Release-iphoneos/TetherCore.build/Objects-normal/arm64/DialLink.bc",
+    "object" : "/Users/aminsharifi/Desktop/tether/ios/TetherCore/build/TetherCore.build/Release-iphoneos/TetherCore.build/Objects-normal/arm64/DialLink.o"
+  },
+  "/Users/aminsharifi/Desktop/tether/ios/TetherCore/Sources/TetherCore/EchoExtension.swift" : {
+    "index-unit-output-path" : "/TetherCore.build/Release-iphoneos/TetherCore.build/Objects-normal/arm64/EchoExtension.o",
+    "llvm-bc" : "/Users/aminsharifi/Desktop/tether/ios/TetherCore/build/TetherCore.build/Release-iphoneos/TetherCore.build/Objects-normal/arm64/EchoExtension.bc",
+    "object" : "/Users/aminsharifi/Desktop/tether/ios/TetherCore/build/TetherCore.build/Release-iphoneos/TetherCore.build/Objects-normal/arm64/EchoExtension.o"
+  },
+  "/Users/aminsharifi/Desktop/tether/ios/TetherCore/Sources/TetherCore/Extensions.swift" : {
+    "index-unit-output-path" : "/TetherCore.build/Release-iphoneos/TetherCore.build/Objects-normal/arm64/Extensions.o",
+    "llvm-bc" : "/Users/aminsharifi/Desktop/tether/ios/TetherCore/build/TetherCore.build/Release-iphoneos/TetherCore.build/Objects-normal/arm64/Extensions.bc",
+    "object" : "/Users/aminsharifi/Desktop/tether/ios/TetherCore/build/TetherCore.build/Release-iphoneos/TetherCore.build/Objects-normal/arm64/Extensions.o"
+  },
+  "/Users/aminsharifi/Desktop/tether/ios/TetherCore/Sources/TetherCore/Handshake.swift" : {
+    "index-unit-output-path" : "/TetherCore.build/Release-iphoneos/TetherCore.build/Objects-normal/arm64/Handshake.o",
+    "llvm-bc" : "/Users/aminsharifi/Desktop/tether/ios/TetherCore/build/TetherCore.build/Release-iphoneos/TetherCore.build/Objects-normal/arm64/Handshake.bc",
+    "object" : "/Users/aminsharifi/Desktop/tether/ios/TetherCore/build/TetherCore.build/Release-iphoneos/TetherCore.build/Objects-normal/arm64/Handshake.o"
+  },
+  "/Users/aminsharifi/Desktop/tether/ios/TetherCore/Sources/TetherCore/LibOpus.swift" : {
+    "index-unit-output-path" : "/TetherCore.build/Release-iphoneos/TetherCore.build/Objects-normal/arm64/LibOpus.o",
+    "llvm-bc" : "/Users/aminsharifi/Desktop/tether/ios/TetherCore/build/TetherCore.build/Release-iphoneos/TetherCore.build/Objects-normal/arm64/LibOpus.bc",
+    "object" : "/Users/aminsharifi/Desktop/tether/ios/TetherCore/build/TetherCore.build/Release-iphoneos/TetherCore.build/Objects-normal/arm64/LibOpus.o"
+  },
+  "/Users/aminsharifi/Desktop/tether/ios/TetherCore/Sources/TetherCore/LinkPolicy.swift" : {
+    "index-unit-output-path" : "/TetherCore.build/Release-iphoneos/TetherCore.build/Objects-normal/arm64/LinkPolicy.o",
+    "llvm-bc" : "/Users/aminsharifi/Desktop/tether/ios/TetherCore/build/TetherCore.build/Release-iphoneos/TetherCore.build/Objects-normal/arm64/LinkPolicy.bc",
+    "object" : "/Users/aminsharifi/Desktop/tether/ios/TetherCore/build/TetherCore.build/Release-iphoneos/TetherCore.build/Objects-normal/arm64/LinkPolicy.o"
+  },
+  "/Users/aminsharifi/Desktop/tether/ios/TetherCore/Sources/TetherCore/Lock.swift" : {
+    "index-unit-output-path" : "/TetherCore.build/Release-iphoneos/TetherCore.build/Objects-normal/arm64/Lock.o",
+    "llvm-bc" : "/Users/aminsharifi/Desktop/tether/ios/TetherCore/build/TetherCore.build/Release-iphoneos/TetherCore.build/Objects-normal/arm64/Lock.bc",
+    "object" : "/Users/aminsharifi/Desktop/tether/ios/TetherCore/build/TetherCore.build/Release-iphoneos/TetherCore.build/Objects-normal/arm64/Lock.o"
+  },
+  "/Users/aminsharifi/Desktop/tether/ios/TetherCore/Sources/TetherCore/MessageText.swift" : {
+    "index-unit-output-path" : "/TetherCore.build/Release-iphoneos/TetherCore.build/Objects-normal/arm64/MessageText.o",
+    "llvm-bc" : "/Users/aminsharifi/Desktop/tether/ios/TetherCore/build/TetherCore.build/Release-iphoneos/TetherCore.build/Objects-normal/arm64/MessageText.bc",
+    "object" : "/Users/aminsharifi/Desktop/tether/ios/TetherCore/build/TetherCore.build/Release-iphoneos/TetherCore.build/Objects-normal/arm64/MessageText.o"
+  },
+  "/Users/aminsharifi/Desktop/tether/ios/TetherCore/Sources/TetherCore/Messages.swift" : {
+    "index-unit-output-path" : "/TetherCore.build/Release-iphoneos/TetherCore.build/Objects-normal/arm64/Messages.o",
+    "llvm-bc" : "/Users/aminsharifi/Desktop/tether/ios/TetherCore/build/TetherCore.build/Release-iphoneos/TetherCore.build/Objects-normal/arm64/Messages.bc",
+    "object" : "/Users/aminsharifi/Desktop/tether/ios/TetherCore/build/TetherCore.build/Release-iphoneos/TetherCore.build/Objects-normal/arm64/Messages.o"
+  },
+  "/Users/aminsharifi/Desktop/tether/ios/TetherCore/Sources/TetherCore/NumberShape.swift" : {
+    "index-unit-output-path" : "/TetherCore.build/Release-iphoneos/TetherCore.build/Objects-normal/arm64/NumberShape.o",
+    "llvm-bc" : "/Users/aminsharifi/Desktop/tether/ios/TetherCore/build/TetherCore.build/Release-iphoneos/TetherCore.build/Objects-normal/arm64/NumberShape.bc",
+    "object" : "/Users/aminsharifi/Desktop/tether/ios/TetherCore/build/TetherCore.build/Release-iphoneos/TetherCore.build/Objects-normal/arm64/NumberShape.o"
+  },
+  "/Users/aminsharifi/Desktop/tether/ios/TetherCore/Sources/TetherCore/PhoneFormat.swift" : {
+    "index-unit-output-path" : "/TetherCore.build/Release-iphoneos/TetherCore.build/Objects-normal/arm64/PhoneFormat.o",
+    "llvm-bc" : "/Users/aminsharifi/Desktop/tether/ios/TetherCore/build/TetherCore.build/Release-iphoneos/TetherCore.build/Objects-normal/arm64/PhoneFormat.bc",
+    "object" : "/Users/aminsharifi/Desktop/tether/ios/TetherCore/build/TetherCore.build/Release-iphoneos/TetherCore.build/Objects-normal/arm64/PhoneFormat.o"
+  },
+  "/Users/aminsharifi/Desktop/tether/ios/TetherCore/Sources/TetherCore/Playout.swift" : {
+    "index-unit-output-path" : "/TetherCore.build/Release-iphoneos/TetherCore.build/Objects-normal/arm64/Playout.o",
+    "llvm-bc" : "/Users/aminsharifi/Desktop/tether/ios/TetherCore/build/TetherCore.build/Release-iphoneos/TetherCore.build/Objects-normal/arm64/Playout.bc",
+    "object" : "/Users/aminsharifi/Desktop/tether/ios/TetherCore/build/TetherCore.build/Release-iphoneos/TetherCore.build/Objects-normal/arm64/Playout.o"
+  },
+  "/Users/aminsharifi/Desktop/tether/ios/TetherCore/Sources/TetherCore/ProblemReport.swift" : {
+    "index-unit-output-path" : "/TetherCore.build/Release-iphoneos/TetherCore.build/Objects-normal/arm64/ProblemReport.o",
+    "llvm-bc" : "/Users/aminsharifi/Desktop/tether/ios/TetherCore/build/TetherCore.build/Release-iphoneos/TetherCore.build/Objects-normal/arm64/ProblemReport.bc",
+    "object" : "/Users/aminsharifi/Desktop/tether/ios/TetherCore/build/TetherCore.build/Release-iphoneos/TetherCore.build/Objects-normal/arm64/ProblemReport.o"
+  },
+  "/Users/aminsharifi/Desktop/tether/ios/TetherCore/Sources/TetherCore/Records.swift" : {
+    "index-unit-output-path" : "/TetherCore.build/Release-iphoneos/TetherCore.build/Objects-normal/arm64/Records.o",
+    "llvm-bc" : "/Users/aminsharifi/Desktop/tether/ios/TetherCore/build/TetherCore.build/Release-iphoneos/TetherCore.build/Objects-normal/arm64/Records.bc",
+    "object" : "/Users/aminsharifi/Desktop/tether/ios/TetherCore/build/TetherCore.build/Release-iphoneos/TetherCore.build/Objects-normal/arm64/Records.o"
+  },
+  "/Users/aminsharifi/Desktop/tether/ios/TetherCore/Sources/TetherCore/SecureSession.swift" : {
+    "index-unit-output-path" : "/TetherCore.build/Release-iphoneos/TetherCore.build/Objects-normal/arm64/SecureSession.o",
+    "llvm-bc" : "/Users/aminsharifi/Desktop/tether/ios/TetherCore/build/TetherCore.build/Release-iphoneos/TetherCore.build/Objects-normal/arm64/SecureSession.bc",
+    "object" : "/Users/aminsharifi/Desktop/tether/ios/TetherCore/build/TetherCore.build/Release-iphoneos/TetherCore.build/Objects-normal/arm64/SecureSession.o"
+  },
+  "/Users/aminsharifi/Desktop/tether/ios/TetherCore/Sources/TetherCore/TetherLink.swift" : {
+    "index-unit-output-path" : "/TetherCore.build/Release-iphoneos/TetherCore.build/Objects-normal/arm64/TetherLink.o",
+    "llvm-bc" : "/Users/aminsharifi/Desktop/tether/ios/TetherCore/build/TetherCore.build/Release-iphoneos/TetherCore.build/Objects-normal/arm64/TetherLink.bc",
+    "object" : "/Users/aminsharifi/Desktop/tether/ios/TetherCore/build/TetherCore.build/Release-iphoneos/TetherCore.build/Objects-normal/arm64/TetherLink.o"
+  },
+  "/Users/aminsharifi/Desktop/tether/ios/TetherCore/Sources/TetherCore/Util.swift" : {
+    "index-unit-output-path" : "/TetherCore.build/Release-iphoneos/TetherCore.build/Objects-normal/arm64/Util.o",
+    "llvm-bc" : "/Users/aminsharifi/Desktop/tether/ios/TetherCore/build/TetherCore.build/Release-iphoneos/TetherCore.build/Objects-normal/arm64/Util.bc",
+    "object" : "/Users/aminsharifi/Desktop/tether/ios/TetherCore/build/TetherCore.build/Release-iphoneos/TetherCore.build/Objects-normal/arm64/Util.o"
+  }
+}

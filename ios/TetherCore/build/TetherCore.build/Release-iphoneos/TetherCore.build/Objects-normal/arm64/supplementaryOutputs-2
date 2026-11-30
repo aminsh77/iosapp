@@ -1,0 +1,12 @@
+{
+  "/Users/aminsharifi/Desktop/tether/ios/TetherCore/Sources/TetherCore/AudioRoute.swift" : {
+    "abi-baseline-json" : "/Users/aminsharifi/Desktop/tether/ios/TetherCore/build/TetherCore.build/Release-iphoneos/TetherCore.build/Objects-normal/arm64/TetherCore.abi.json",
+    "const-values" : "/Users/aminsharifi/Desktop/tether/ios/TetherCore/build/TetherCore.build/Release-iphoneos/TetherCore.build/Objects-normal/arm64/TetherCore-primary.swiftconstvalues",
+    "dependencies" : "/Users/aminsharifi/Desktop/tether/ios/TetherCore/build/TetherCore.build/Release-iphoneos/TetherCore.build/Objects-normal/arm64/TetherCore-primary.d",
+    "diagnostics" : "/Users/aminsharifi/Desktop/tether/ios/TetherCore/build/TetherCore.build/Release-iphoneos/TetherCore.build/Objects-normal/arm64/TetherCore-primary.dia",
+    "objc-header" : "/Users/aminsharifi/Desktop/tether/ios/TetherCore/build/TetherCore.build/Release-iphoneos/TetherCore.build/Objects-normal/arm64/TetherCore-Swift.h",
+    "swiftdoc" : "/Users/aminsharifi/Desktop/tether/ios/TetherCore/build/TetherCore.build/Release-iphoneos/TetherCore.build/Objects-normal/arm64/TetherCore.swiftdoc",
+    "swiftmodule" : "/Users/aminsharifi/Desktop/tether/ios/TetherCore/build/TetherCore.build/Release-iphoneos/TetherCore.build/Objects-normal/arm64/TetherCore.swiftmodule",
+    "swiftsourceinfo" : "/Users/aminsharifi/Desktop/tether/ios/TetherCore/build/TetherCore.build/Release-iphoneos/TetherCore.build/Objects-normal/arm64/TetherCore.swiftsourceinfo"
+  }
+}

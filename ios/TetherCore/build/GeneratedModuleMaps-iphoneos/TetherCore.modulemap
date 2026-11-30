@@ -1,0 +1,4 @@
+module TetherCore {
+header "TetherCore-Swift.h"
+export *
+}

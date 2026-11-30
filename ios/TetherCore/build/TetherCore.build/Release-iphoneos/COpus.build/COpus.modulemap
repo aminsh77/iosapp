@@ -1,0 +1,4 @@
+module COpus {
+umbrella "/Users/aminsharifi/Desktop/tether/ios/TetherCore/Sources/COpus/include"
+export *
+}
